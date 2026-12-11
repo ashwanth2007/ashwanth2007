@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-label="open source contributions">
+<style>
+  text { font-family: ui-monospace, 'JetBrains Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; font-size: 14px; fill: #1F2328; }
+  .m { fill: #59636E; } .a { fill: #0969DA; font-weight: 700; }
+  .k { fill: #BC4C00; font-weight: 700; } .g { fill: #1A7F37; } .w { fill: #9A6700; }
+  .ascii text { font-size: 15px; letter-spacing: -0.5px; }
+  .ln { }
+  .cur { animation: blink 1s steps(1) infinite; }
+  @keyframes in { from { opacity: 0; transform: translateX(-6px); } to { opacity: 1; transform: none; } }
+  @keyframes blink { 50% { opacity: 0; } }
+  @media (prefers-reduced-motion: reduce) { .ln { animation: none; opacity: 1; } .cur { animation: none; } }
+</style>
+<rect width="900" height="270" rx="12" fill="#FFFFFF" stroke="#D0D7DE"/>
+<text x="28" y="38"><tspan class="a">$</tspan> gh pr list --author ashwanth2007 --upstream</text>
+<text class="m" x="28" y="62">repository</text><text class="m" x="470" y="62">stars</text><text class="m" x="580" y="62">status</text>
+<g class="ln" style="animation-delay:0.00s"><text x="28" y="92" class="k">ollama/ollama</text><text x="470" y="92">189.9k</text><text x="580" y="92"><tspan class="w">3 in review</tspan></text></g>
+<g class="ln" style="animation-delay:0.08s"><text x="28" y="122" class="k">langflow-ai/langflow</text><text x="470" y="122">157.2k</text><text x="580" y="122"><tspan class="w">2 in review</tspan></text></g>
+<g class="ln" style="animation-delay:0.16s"><text x="28" y="152" class="k">vercel/next.js</text><text x="470" y="152">144.1k</text><text x="580" y="152"><tspan class="w">1 in review</tspan></text></g>
+<g class="ln" style="animation-delay:0.24s"><text x="28" y="182" class="k">mitmproxy/mitmproxy</text><text x="470" y="182">47.5k</text><text x="580" y="182"><tspan class="w">2 in review</tspan></text></g>
+<g class="ln" style="animation-delay:0.32s"><text x="28" y="212" class="k">sgl-project/sglang</text><text x="470" y="212">39.7k</text><text x="580" y="212"><tspan class="w">2 in review</tspan></text></g>
+<g class="ln" style="animation-delay:0.40s"><text x="28" y="242" class="k">certbot/certbot</text><text x="470" y="242">33.4k</text><text x="580" y="242"><tspan class="w">1 in review</tspan></text></g>
+</svg>
